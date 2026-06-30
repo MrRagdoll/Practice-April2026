@@ -1,0 +1,72 @@
+<linker>
+	<assembly fullname="Assembly-CSharp" ignoreIfMissing="1">
+		<type fullname="IM_fastExit">
+			<method name="IM_Exit"/>
+			<method name="IM_Exit"/>
+			<method name="IM_Exit"/>
+			<method name="IM_Exit"/>
+			<method name="IM_Exit"/>
+			<method name="IM_Exit"/>
+		</type>
+		<type fullname="IM_menu">
+			<method name="ChangeLang"/>
+			<method name="IM_Back"/>
+			<method name="IM_Back"/>
+			<method name="IM_Collectibles"/>
+			<method name="IM_Exit"/>
+			<method name="IM_Info"/>
+			<method name="IM_SpawnPrefabLoad"/>
+		</type>
+		<type fullname="IM_pause">
+			<method name="IM_BackToLab"/>
+		</type>
+		<type fullname="IM_saveLab">
+			<method name="IM_SaveLab"/>
+			<method name="IM_SaveLab"/>
+			<method name="IM_SaveLab"/>
+			<method name="IM_SaveLab"/>
+		</type>
+		<type fullname="IM_selectGame">
+			<method name="IM_LoadGame"/>
+			<method name="IM_LoadGame"/>
+			<method name="IM_LoadGame"/>
+			<method name="IM_NewGame"/>
+			<method name="IM_NewGame"/>
+			<method name="IM_NewGame"/>
+			<method name="IM_SpawnPrefabLoad"/>
+			<method name="IM_SpawnPrefabLoad"/>
+			<method name="IM_SpawnPrefabLoad"/>
+			<method name="IM_SpawnPrefabLoad"/>
+			<method name="IM_SpawnPrefabLoad"/>
+			<method name="IM_SpawnPrefabLoad"/>
+		</type>
+		<type fullname="IM_settings">
+			<method name="IM_ApplySettings"/>
+			<method name="IM_ApplySettings"/>
+			<method name="IM_BackToOptins"/>
+			<method name="IM_Controls"/>
+			<method name="IM_Fullscreen"/>
+			<method name="IM_Fullscreen"/>
+			<method name="IM_Fullscreen"/>
+			<method name="IM_SetQuality"/>
+			<method name="IM_SetQuality"/>
+			<method name="IM_SetResolution"/>
+			<method name="IM_SetResolution"/>
+			<method name="SaveSettings"/>
+			<method name="SaveSettings"/>
+			<method name="SaveSettings"/>
+		</type>
+		<type fullname="IM_showMergeMenu">
+			<method name="IM_CreateNewChar"/>
+			<method name="IM_CreateNewChar"/>
+			<method name="IM_Resume"/>
+			<method name="IM_Resume"/>
+			<method name="IM_Resume"/>
+			<method name="IM_Resume"/>
+			<method name="IM_Resume"/>
+		</type>
+		<type fullname="IM_showRadarMenu">
+			<method name="IM_Resume"/>
+		</type>
+	</assembly>
+</linker>

@@ -1,0 +1,65 @@
+!SESSION 2026-05-15 22:57:11.682 -----------------------------------------------
+eclipse.buildId=4.39.0.20260305-0817
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=ru_RU
+Framework arguments:  -product org.eclipse.epp.package.java.product /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/IM_loadAnim.cs
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.eclipse.epp.package.java.product /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/IM_loadAnim.cs
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-15 22:57:22.254
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-15 22:57:48.531
+!MESSAGE Logback config file: /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.101.20251017-1242.xml
+!SESSION 2026-05-15 23:08:59.695 -----------------------------------------------
+eclipse.buildId=4.39.0.20260305-0817
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=ru_RU
+Framework arguments:  -product org.eclipse.epp.package.java.product /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/IM_loadAnim.cs
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.eclipse.epp.package.java.product /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/IM_loadAnim.cs
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-15 23:09:03.978
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-15 23:09:05.930
+!MESSAGE Logback config file: /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.101.20251017-1242.xml
+!SESSION 2026-05-15 23:20:14.513 -----------------------------------------------
+eclipse.buildId=4.39.0.20260305-0817
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=ru_RU
+Framework arguments:  -product org.eclipse.epp.package.java.product /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/IM_loadAnim.cs
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.eclipse.epp.package.java.product /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/IM_loadAnim.cs
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-15 23:20:18.813
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-15 23:20:46.028
+!MESSAGE Logback config file: /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.101.20251017-1242.xml
+!SESSION 2026-05-15 23:24:56.882 -----------------------------------------------
+eclipse.buildId=4.39.0.20260305-0817
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=ru_RU
+Framework arguments:  -product org.eclipse.epp.package.java.product /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/IM_loadIOutro.cs
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.eclipse.epp.package.java.product /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/IM_loadIOutro.cs
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-15 23:24:58.933
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-15 23:25:12.179
+!MESSAGE Logback config file: /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.101.20251017-1242.xml
+!SESSION 2026-05-19 01:19:24.704 -----------------------------------------------
+eclipse.buildId=4.39.0.20260305-0817
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=ru_RU
+Framework arguments:  -product org.eclipse.epp.package.java.product /home/dearson/Unity/Hub/Editor/6000.4.7f1/Editor/newGameSave/genome5.xml
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.eclipse.epp.package.java.product /home/dearson/Unity/Hub/Editor/6000.4.7f1/Editor/newGameSave/genome5.xml
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-19 01:19:36.171
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-19 01:19:49.214
+!MESSAGE Logback config file: /media/dearson/Новый том/unity_game/Kormilcin 1022 (Imergination)/Assets/scripts/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.101.20251017-1242.xml

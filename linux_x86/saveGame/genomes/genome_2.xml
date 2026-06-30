@@ -1,0 +1,23 @@
+<genome_descr id="2">
+  <gen1>
+    <class>2</class>
+  </gen1>
+  <gen2>
+    <speed>1,332185</speed>
+  </gen2>
+  <gen3>
+    <health>145</health>
+  </gen3>
+  <gen4>
+    <volution>135</volution>
+  </gen4>
+  <gen5>
+    <energy>123</energy>
+  </gen5>
+  <genX sex="False">
+    <jump>0</jump>
+  </genX>
+  <genD>
+    <dominance>4</dominance>
+  </genD>
+</genome_descr>
